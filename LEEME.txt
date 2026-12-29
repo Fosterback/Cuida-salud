@@ -1,0 +1,5 @@
+CuidaSalud para tu web
+1. Sube TODO el contenido de esta carpeta (incluida lib) a una misma carpeta de tu web, con HTTPS.
+2. Abre la dirección en Chrome en tu Android.
+3. Menú (tres puntos) > "Instalar aplicación" o "Añadir a pantalla de inicio".
+Tus datos anteriores no pasan solos: en la app antigua, Progreso > Guardar copia de seguridad; en la nueva, Restaurar una copia (una por usuario).
