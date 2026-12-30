@@ -1,4 +1,4 @@
-CuidaSalud para tu web
+Espacio Salud para tu web
 1. Sube TODO el contenido de esta carpeta (incluida lib) a una misma carpeta de tu web, con HTTPS.
 2. Abre la dirección en Chrome en tu Android.
 3. Menú (tres puntos) > "Instalar aplicación" o "Añadir a pantalla de inicio".
